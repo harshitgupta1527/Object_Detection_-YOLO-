@@ -1,0 +1,26 @@
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/sql_app.db
+backend/uploads/
+backend/processed/
+backend/thumbnails/
+backend/reports/
+backend/.pytest_cache/
+yolo*.pt
+backend/yolo*.pt
+runs/
+.env
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.log
