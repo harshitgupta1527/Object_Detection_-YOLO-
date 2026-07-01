@@ -115,3 +115,6 @@ The application will be available at `http://localhost:5173`
 - **Database Errors**: By default, SQLite is used and the database file (`sql_app.db`) is generated automatically. If you encounter schema errors, delete `sql_app.db` and restart the backend.
 - **Port Conflicts**: Ensure ports `8000` and `5173` are not being used by other applications.
 - **YOLO Model Downloads**: The first time you run a detection, the YOLO model (`yolov8n.pt` or `yolo11n.pt`) will automatically download. This might take a moment depending on your internet connection.
+
+
+**Intern ID:CMPPJXZLO0**
